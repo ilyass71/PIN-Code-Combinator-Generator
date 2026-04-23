@@ -1,4 +1,4 @@
-#### PIN Code Combinator Generator
+### PIN Code Combinator Generator
 ### Objective
 
 The objective of this project is to create a Python script that generates all possible 4-digit PIN codes while practicing basic programming concepts such as loops and string formatting. I then used the generated wordlist in a controlled environment to test how a system handles multiple input attempts, using tools like ffuf to fuzz the codes.
